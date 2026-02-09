@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TxC Proposal Intake</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+        --bg: #f6f7fb;
+        --card: #ffffff;
+        --text: #1f2430;
+        --muted: #6d7380;
+        --primary: #3d5afe;
+        --primary-dark: #2b45d3;
+        --border: #e1e5ee;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      header {
+        background: linear-gradient(120deg, #3d5afe, #7c4dff);
+        color: #fff;
+        padding: 3.5rem 1.5rem;
+      }
+
+      .container {
+        max-width: 1080px;
+        margin: 0 auto;
+      }
+
+      .header-grid {
+        display: grid;
+        gap: 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        align-items: center;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.4rem 0.9rem;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+
+      main {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+        padding: 2rem;
+        border: 1px solid var(--border);
+      }
+
+      .section-title {
+        font-size: 1.35rem;
+        margin: 0 0 0.5rem;
+      }
+
+      .section-subtitle {
+        color: var(--muted);
+        margin: 0 0 2rem;
+      }
+
+      .form-grid {
+        display: grid;
+        gap: 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      }
+
+      label {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 0.75rem 0.9rem;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        font-size: 1rem;
+        background: #fff;
+      }
+
+      textarea {
+        min-height: 140px;
+        resize: vertical;
+      }
+
+      .status-panel {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .status-item {
+        border: 1px solid var(--border);
+        padding: 1rem;
+        border-radius: 12px;
+        background: #f9fafc;
+      }
+
+      .status-item h4 {
+        margin: 0 0 0.35rem;
+      }
+
+      .muted {
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .actions {
+        margin-top: 2rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      button {
+        padding: 0.85rem 1.6rem;
+        border: none;
+        border-radius: 999px;
+        background: var(--primary);
+        color: #fff;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.2s ease;
+      }
+
+      button.secondary {
+        background: #eef1ff;
+        color: var(--primary-dark);
+      }
+
+      button:hover {
+        background: var(--primary-dark);
+      }
+
+      button.secondary:hover {
+        background: #dfe4ff;
+      }
+
+      footer {
+        padding: 2rem 1.5rem;
+        color: var(--muted);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container header-grid">
+        <div>
+          <div class="pill">Proposal Intake Portal</div>
+          <h1>TxC Division Proposal Submission</h1>
+          <p class="muted">
+            Centralized proposal intake for silk, jute, and allied divisions with TxC as the nodal
+            agency.
+          </p>
+        </div>
+        <div class="status-panel">
+          <div class="status-item">
+            <h4>Nodal Agency</h4>
+            <p class="muted">TxC (Textile Coordination Cell)</p>
+          </div>
+          <div class="status-item">
+            <h4>System Owner</h4>
+            <p class="muted">Secretary, Ministry of Textiles</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container card">
+        <h2 class="section-title">Submit a Division Proposal</h2>
+        <p class="section-subtitle">
+          Provide project details so TxC can route proposals to the right division review team.
+        </p>
+
+        <form>
+          <div class="form-grid">
+            <div>
+              <label for="proposal-title">Proposal Title</label>
+              <input
+                id="proposal-title"
+                name="proposal-title"
+                type="text"
+                placeholder="e.g. Sustainable Silk Cluster Initiative"
+              />
+            </div>
+            <div>
+              <label for="division">Division</label>
+              <select id="division" name="division">
+                <option>Silk</option>
+                <option>Jute</option>
+                <option>Handloom</option>
+                <option>Technical Textiles</option>
+                <option>Apparel &amp; Made-ups</option>
+              </select>
+            </div>
+            <div>
+              <label for="contact-name">Primary Contact</label>
+              <input
+                id="contact-name"
+                name="contact-name"
+                type="text"
+                placeholder="Full name"
+              />
+            </div>
+            <div>
+              <label for="contact-email">Contact Email</label>
+              <input
+                id="contact-email"
+                name="contact-email"
+                type="email"
+                placeholder="name@example.gov.in"
+              />
+            </div>
+            <div>
+              <label for="budget">Estimated Budget</label>
+              <input id="budget" name="budget" type="text" placeholder="₹ in crores" />
+            </div>
+            <div>
+              <label for="timeline">Expected Timeline</label>
+              <input id="timeline" name="timeline" type="text" placeholder="e.g. 18 months" />
+            </div>
+          </div>
+
+          <div style="margin-top: 1.5rem;">
+            <label for="summary">Proposal Summary</label>
+            <textarea
+              id="summary"
+              name="summary"
+              placeholder="Outline objectives, outcomes, and required approvals."
+            ></textarea>
+          </div>
+
+          <div class="form-grid" style="margin-top: 1.5rem;">
+            <div>
+              <label for="attachments">Attachments</label>
+              <input id="attachments" name="attachments" type="file" />
+            </div>
+            <div>
+              <label for="review-urgency">Review Urgency</label>
+              <select id="review-urgency" name="review-urgency">
+                <option>Standard (15 working days)</option>
+                <option>Priority (7 working days)</option>
+                <option>Urgent (3 working days)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="submit">Submit to TxC</button>
+            <button type="button" class="secondary">Save Draft</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      TxC Proposal Intake &mdash; Secretary owned system for cross-division review.
+    </footer>
+  </body>
+</html>
